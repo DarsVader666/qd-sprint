@@ -44,3 +44,6 @@ sealed.txt
 
 # ---- 个人/自动化脚本，绝不入库 ----
 enaea-autoplay/
+
+# 临时目录
+.tmp-antigravity-zh/
